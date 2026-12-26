@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/robotics/build/cmake_install.cmake",
+		"C:/robotics/build/_deps/glfw-build/cmake_install.cmake",
+		"C:/robotics/build/_deps/glfw-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
